@@ -1,0 +1,6 @@
+{
+  "name": "scope-plan-puller",
+  "private": true,
+  "type": "module",
+  "description": "Pulls scope plans out of bid drawing sets. Runs in the browser; the engine also runs in Node."
+}
